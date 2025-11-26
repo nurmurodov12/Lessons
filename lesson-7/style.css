@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.element {
+    width: 400px;
+    height: 400px;
+    background-color: lightgoldenrodyellow;
+    border: 35px dotted black;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    margin: 150px auto;
+    transition: 2s all;
+    background-image: url(https://images.pexels.com/photos/2295744/pexels-photo-2295744.jpeg?cs=srgb&dl=pexels-alex-andrews-271121-2295744.jpg&fm=jpg);
+    background-color: red;
+    background-size: cover;
+    background-position: center;
+    background-origin: padding-box;
+    background-repeat: no-repeat;
+    /* background-clip: content-box; */
+
+    
+}
+
+body {
+    
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_j7y-1rwIsAgPFGFfkhbdVJKmDwhQZUGJyA&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    padding: 25px;
+    font-size: 45px;
+
+    color: white;
+    background-color: rgba(255, 255, 255, 0.143);
+    transition: 2s;
+}
+
+.element:hover {
+    width: 700px;
+    height: 600px;
+    
+}
+h1:hover{
+    backdrop-filter: blur(10px);
+}
+

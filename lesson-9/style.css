@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+    padding: 100px;
+}
+
+.switch {
+    position: relative;
+    width: 210px;
+    height: 110px;
+    appearance: none;
+    background-color: black;
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.switch::before {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: red;
+    left: 5px;
+    transition: 0.2s linear;
+}
+
+.switch:checked::before {
+    left: calc(210px - 100px - 5px);
+    background-color: limegreen;
+}
